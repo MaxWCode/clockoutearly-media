@@ -1,0 +1,61 @@
+name: Daily post
+
+on:
+  schedule:
+    # 18:07 UTC = 18:07 London in winter, 19:07 in summer.
+    # (Avoids the top of the hour, when GitHub's scheduler is busiest and runs late.)
+    - cron: "7 18 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (render and show what would post, but don't post)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write   # to commit the slide images and the publish record
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - run: pip install pillow
+
+      - name: Render slides
+        run: python render.py
+
+      - name: Configure git
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Publish next post
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          NEW_TOKEN_FILE: ${{ runner.temp }}/new_token
+        run: python publish.py --next ${{ inputs.dry_run && '--dry-run' || '' }}
+
+      - name: Save refreshed Instagram token
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.SECRETS_PAT }}
+          NEW_TOKEN_FILE: ${{ runner.temp }}/new_token
+        run: |
+          if [ ! -s "$NEW_TOKEN_FILE" ]; then exit 0; fi
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::warning::Instagram issued a new token but SECRETS_PAT isn't set, so it couldn't be saved. See README."
+            exit 0
+          fi
+          gh secret set IG_ACCESS_TOKEN --repo "$GITHUB_REPOSITORY" < "$NEW_TOKEN_FILE"
+          echo "Saved the refreshed Instagram token."

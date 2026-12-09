@@ -1,0 +1,37 @@
+{
+  "id": "02-excel-formulas",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Stop googling Excel formulas. **Describe it instead.**",
+      "sub": "Works for Excel and Google Sheets."
+    },
+    {
+      "type": "text",
+      "body": "20 minutes on a forum\nfor **one formula.**",
+      "small": "We've all been there."
+    },
+    {
+      "type": "text",
+      "label": "How",
+      "body": "Tell the AI **what's in your columns.**\n\nThen say what you want in plain English."
+    },
+    {
+      "type": "prompt",
+      "code": "I'm using [Excel / Google Sheets].\nMy columns: A = [ ], B = [ ], C = [ ]. Data starts in row 2.\n\nWrite a formula for cell [ ] that [what you want, in plain English].\n\nExplain it in one sentence, and tell me what to change if my data grows."
+    },
+    {
+      "type": "output",
+      "label": "Example",
+      "body": "\"A = name, B = date, C = amount. In F2, total the amount for the name in E2, this month only.\"\n\n**=SUMIFS(C:C, A:A, E2, B:B, \">=\"&EOMONTH(TODAY(),-1)+1, B:B, \"<=\"&EOMONTH(TODAY(),0))**\n\nAdds up column C where the name matches E2 and the date is in the current month.",
+      "source": "Example output from Claude. Test any formula on a copy of your sheet first."
+    },
+    {
+      "type": "cta",
+      "body": "Send this to the coworker who's **always fighting Excel.**",
+      "sub": "Follow for one AI shortcut a day."
+    }
+  ],
+  "caption": "Stop googling Excel formulas. Describe what you want instead.\n\nTell the AI what's in each column, say what you want in plain English, and it writes the formula and explains it.\n\nPrompt is on slide 4. Save it.\n\n#excel #googlesheets #aitools #productivity #worksmarter",
+  "approved": true
+}

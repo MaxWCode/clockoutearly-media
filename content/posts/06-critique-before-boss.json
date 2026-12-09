@@ -1,0 +1,40 @@
+{
+  "id": "06-critique-before-boss",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Let AI **tear your work apart** before your boss does"
+    },
+    {
+      "type": "text",
+      "body": "The feedback you get after you hit send is **the expensive kind.**"
+    },
+    {
+      "type": "text",
+      "label": "How",
+      "body": "Paste in your draft: a proposal, report, slides or an important email.\n\nThen add the prompt on the next slide."
+    },
+    {
+      "type": "prompt",
+      "code": "Act as a sceptical senior manager reading this for the first time.\n\nList the 5 weakest points, in order of how badly they'd hurt me.\n\nFor each: quote the line, say why it's weak, suggest a fix.\n\nDon't rewrite the whole thing. Don't be polite."
+    },
+    {
+      "type": "output",
+      "label": "Example: weak point #1",
+      "body": "**\"This will significantly improve efficiency.\"**\n\nWhy it's weak: no number, no baseline. A manager will ask \"by how much?\" and you won't have an answer.\n\nFix: \"This cuts the weekly report from 3 hours to 40 minutes, based on last month's timings.\"",
+      "source": "Example output from Claude."
+    },
+    {
+      "type": "text",
+      "label": "Why \"don't be polite\"",
+      "body": "By default, AI **flatters you.**",
+      "small": "Telling it to be blunt is what makes the feedback useful."
+    },
+    {
+      "type": "cta",
+      "body": "**Save this.** Use it on everything important."
+    }
+  ],
+  "caption": "Get your work critiqued by AI before your boss sees it.\n\n\"Don't be polite\" is doing the heavy lifting here: by default AI tells you your work is great.\n\nPrompt on slide 4.\n\n#aitools #career #productivity #worksmarter #officelife",
+  "approved": true
+}

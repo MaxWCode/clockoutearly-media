@@ -1,0 +1,34 @@
+{
+  "id": "08-learn-any-tool",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "The fastest way to learn **any work tool**"
+    },
+    {
+      "type": "text",
+      "body": "Watching tutorials isn't learning.\n\n**Being quizzed is.**"
+    },
+    {
+      "type": "prompt",
+      "code": "I want to get good at [pivot tables / SQL / PowerPoint] for my job as a [role].\n\nTeach me one concept at a time. After each one, give me a short practical task and wait for my answer.\n\nCorrect me before moving on."
+    },
+    {
+      "type": "output",
+      "label": "Example",
+      "body": "**Concept 1: what a pivot table is for.**\nIt summarises a big table by grouping rows, like total sales per region, without any formulas.\n\n**Your task:** you have 500 rows of sales with columns Region, Rep and Amount. Which column goes in Rows and which in Values to get total sales per region?",
+      "source": "Example output from Claude. It waits for your answer before moving on."
+    },
+    {
+      "type": "text",
+      "body": "It adapts to your level and **won't move on until you get it.**",
+      "small": "15 minutes a day for 2 weeks beats most online courses."
+    },
+    {
+      "type": "cta",
+      "body": "**Save this,** then pick one skill to start tonight."
+    }
+  ],
+  "caption": "The fastest way to learn any work tool: make AI quiz you instead of watching tutorials.\n\nIt teaches one concept, gives you a task, and corrects you before moving on.\n\nPrompt on slide 3.\n\n#learning #excel #aitools #career #worksmarter",
+  "approved": true
+}

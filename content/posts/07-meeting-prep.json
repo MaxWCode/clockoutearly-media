@@ -1,0 +1,38 @@
+{
+  "id": "07-meeting-prep",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Walk into any meeting **looking like you prepped for an hour**"
+    },
+    {
+      "type": "prompt",
+      "label": "1 · Meeting with a company",
+      "code": "I have a meeting with [company] about [topic].\n\nGive me: what they do in 2 lines, 3 things likely on their mind right now, and 5 questions that would make me sound well-prepared.",
+      "hint": "Turn on web search, or paste in text from their website, so the information is current."
+    },
+    {
+      "type": "prompt",
+      "label": "2 · Your own update",
+      "code": "Here are my notes on what I did this week: [paste].\n\nTurn them into a 30-second spoken update: one win, one blocker, one ask."
+    },
+    {
+      "type": "output",
+      "label": "Example: prompt 2",
+      "body": "**Win:** the new invoice template is live, and late payments are already down this month.\n\n**Blocker:** I'm waiting on IT for access to the finance dashboard.\n\n**Ask:** could you nudge IT, or point me to who can approve it?",
+      "source": "Example output from Claude."
+    },
+    {
+      "type": "text",
+      "label": "Careful",
+      "body": "Check facts about real companies **yourself.**",
+      "small": "AI can be out of date or simply wrong about specific companies."
+    },
+    {
+      "type": "cta",
+      "body": "Send this to someone with **a big meeting this week.**"
+    }
+  ],
+  "caption": "Two prompts to prep for any meeting in 2 minutes: one to research who you're meeting, one to turn your week into a sharp 30-second update.\n\nAlways double-check facts about real companies.\n\n#meetings #aitools #career #productivity #worksmarter",
+  "approved": true
+}

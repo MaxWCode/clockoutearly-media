@@ -1,0 +1,46 @@
+{
+  "id": "04-awkward-emails",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "3 prompts for the emails **you keep putting off**"
+    },
+    {
+      "type": "text",
+      "body": "Chasing someone.\nSaying no.\nPushing back on your boss.",
+      "small": "AI is surprisingly good at exactly these."
+    },
+    {
+      "type": "prompt",
+      "label": "1 · Chase a reply",
+      "code": "Write a short, friendly follow-up to someone who hasn't replied in [X days] about [topic].\n\nNo guilt-tripping. Make it easy to reply with one line."
+    },
+    {
+      "type": "prompt",
+      "label": "2 · Say no",
+      "code": "Help me decline [request] politely.\n\nKeep the relationship warm, offer [alternative] if possible, under 80 words."
+    },
+    {
+      "type": "prompt",
+      "label": "3 · Push back",
+      "code": "My manager asked for [X] by [date]. That's not realistic because [reason].\n\nWrite a reply that's calm, offers 2 options, and doesn't sound defensive."
+    },
+    {
+      "type": "output",
+      "label": "Example: prompt 1",
+      "body": "Hi Jordan, just bumping this in case it got buried. Are you still happy for us to go ahead with the Thursday date? A quick yes or no is all I need. Thanks!",
+      "source": "Example output from Claude."
+    },
+    {
+      "type": "text",
+      "label": "Tip",
+      "body": "Add **\"sound like a normal person, not a corporate robot\"** to any of these."
+    },
+    {
+      "type": "cta",
+      "body": "**Save this** for the next email you're dreading."
+    }
+  ],
+  "caption": "3 prompts for the emails you keep putting off: chasing someone, saying no, and pushing back on your boss.\n\nCopy them from slides 3–5. Add \"sound like a normal person\" if it comes out too stiff.\n\n#email #aitools #productivity #worklife #worksmarter",
+  "approved": true
+}

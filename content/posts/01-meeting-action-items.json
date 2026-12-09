@@ -1,0 +1,78 @@
+{
+  "id": "01-meeting-action-items",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Messy meeting notes → **clear action items** in 10 seconds",
+      "sub": "One prompt. Works in ChatGPT, Claude or Gemini."
+    },
+    {
+      "type": "text",
+      "body": "You left the meeting with 3 pages of notes.\n\nNobody knows **who's doing what.**"
+    },
+    {
+      "type": "output",
+      "label": "Before: the notes",
+      "body": "ok so Q1 launch moving to march?? sam said design not ready. priya to check w/ legal re: pricing page. budget — tom thinks we're over, needs numbers. someone should email the agency. next sync thurs maybe"
+    },
+    {
+      "type": "text",
+      "label": "How",
+      "body": "Paste your notes into **any AI chatbot.**\n\nAdd the prompt on the next slide underneath. That's it."
+    },
+    {
+      "type": "prompt",
+      "code": "Turn these meeting notes into a table: Task | Owner | Deadline.\n\nIf an owner or deadline isn't stated, write \"UNCLEAR\" instead of guessing.\n\nThen write a 4-line follow-up email summarising the decisions.",
+      "hint": "The UNCLEAR line stops the AI making things up."
+    },
+    {
+      "type": "output",
+      "label": "After",
+      "table": [
+        [
+          "Task",
+          "Owner",
+          "Deadline"
+        ],
+        [
+          "Confirm Q1 launch date (March?)",
+          "UNCLEAR",
+          "UNCLEAR"
+        ],
+        [
+          "Get design ready for launch",
+          "UNCLEAR",
+          "UNCLEAR"
+        ],
+        [
+          "Check pricing page with legal",
+          "Priya",
+          "UNCLEAR"
+        ],
+        [
+          "Pull budget numbers",
+          "Tom",
+          "UNCLEAR"
+        ],
+        [
+          "Email the agency",
+          "UNCLEAR",
+          "UNCLEAR"
+        ],
+        [
+          "Next sync",
+          "—",
+          "Thursday (tbc)"
+        ]
+      ],
+      "source": "Example output from Claude. Every UNCLEAR = something to chase."
+    },
+    {
+      "type": "cta",
+      "body": "**Save this** for your next meeting.",
+      "sub": "Follow for one AI shortcut a day."
+    }
+  ],
+  "caption": "Messy meeting notes → clear action items in 10 seconds.\n\nThe trick is the UNCLEAR line: it stops the AI guessing, and shows you exactly what to chase after the meeting.\n\nPrompt is on slide 5. Save it for your next meeting.\n\n#aitools #productivity #meetings #chatgpt #worksmarter",
+  "approved": true
+}

@@ -1,0 +1,41 @@
+{
+  "id": "05-read-long-reports",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "40-page report? **Read it in 2 minutes.**"
+    },
+    {
+      "type": "text",
+      "body": "Your boss sent the PDF.\n\nThe meeting's **in an hour.**"
+    },
+    {
+      "type": "text",
+      "label": "How",
+      "body": "Upload the PDF to ChatGPT, Claude or Gemini.\n\nAll three take file uploads on their free plans."
+    },
+    {
+      "type": "prompt",
+      "code": "Summarise this document in:\n1) 5 bullet points a busy manager needs to know\n2) Any numbers or deadlines that matter\n3) 3 smart questions I could ask in the meeting about it\n\nQuote the page number for each point."
+    },
+    {
+      "type": "text",
+      "label": "Why page numbers",
+      "body": "So you can **check any point in seconds.**",
+      "small": "AI summaries can get things wrong. The page numbers mean you never repeat a mistake in the meeting."
+    },
+    {
+      "type": "text",
+      "label": "Careful",
+      "body": "Don't upload anything **confidential.**",
+      "small": "Check your company's AI policy first. Many companies have an approved tool you should use instead."
+    },
+    {
+      "type": "cta",
+      "body": "**Save this** for the next report you're sent.",
+      "sub": "Follow for one AI shortcut a day."
+    }
+  ],
+  "caption": "40-page report and a meeting in an hour? Upload it to any AI chatbot with this prompt.\n\nThe page-number line is the important bit: you can check every point before you say it out loud.\n\nFree plans limit how many files you can upload a day. Never upload confidential documents without checking your company's AI policy.\n\n#aitools #productivity #pdf #worksmarter #officelife",
+  "approved": true
+}

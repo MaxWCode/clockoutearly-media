@@ -1,0 +1,68 @@
+{
+  "id": "03-screenshot-to-spreadsheet",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Screenshot of a table → **editable spreadsheet**",
+      "sub": "Stop retyping tables from PDFs."
+    },
+    {
+      "type": "text",
+      "body": "The data's stuck in a PDF or an image.\n\nYou're about to **retype it by hand.**"
+    },
+    {
+      "type": "text",
+      "label": "How",
+      "body": "Take a screenshot of the table.\n\nUpload it to ChatGPT, Claude or Gemini with the prompt on the next slide."
+    },
+    {
+      "type": "prompt",
+      "code": "Extract this table exactly as shown, as a table I can copy into Excel.\n\nDon't fix, round or change any numbers.\nIf you can't read a cell, write [?] instead of guessing.",
+      "hint": "Copy the table from the chat and paste it into Excel or Google Sheets. The columns stay in place."
+    },
+    {
+      "type": "output",
+      "label": "Example output",
+      "table": [
+        [
+          "Region",
+          "Q1",
+          "Q2",
+          "Q3"
+        ],
+        [
+          "North",
+          "12,400",
+          "13,150",
+          "[?]"
+        ],
+        [
+          "South",
+          "9,800",
+          "10,020",
+          "11,300"
+        ],
+        [
+          "West",
+          "15,100",
+          "14,870",
+          "16,050"
+        ]
+      ],
+      "source": "[?] = a cell it couldn't read. Check it against the original."
+    },
+    {
+      "type": "text",
+      "label": "Always",
+      "body": "Spot-check **3 numbers** against the original.",
+      "small": "AI can misread digits. 10 seconds of checking saves an embarrassing report."
+    },
+    {
+      "type": "cta",
+      "body": "**Save this** for the next PDF you're sent.",
+      "sub": "Free plans limit uploads per day."
+    }
+  ],
+  "caption": "Retyping tables is a waste of your life.\n\nScreenshot it, upload it to any AI chatbot with this prompt, paste the result into your spreadsheet.\n\nThe [?] rule matters: it marks cells the AI couldn't read instead of letting it guess. Always spot-check a few numbers.\n\n#excel #pdf #aitools #productivity #worksmarter",
+  "approved": true
+}
