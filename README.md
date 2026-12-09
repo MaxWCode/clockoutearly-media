@@ -1,6 +1,6 @@
 # clockoutearly-media
 
-The automatic publishing setup for **[@clockoutearly.ai](https://instagram.com/clockoutearly.ai)**: AI shortcuts for your 9–5.
+The automatic publishing setup for **[@ai.for.your.9to5](https://instagram.com/ai.for.your.9to5)**: AI shortcuts for your 9–5.
 
 Every day at 18:07 UTC a GitHub Action:
 1. renders each post in `content/posts/` into slides (`render.py`, using headless Chrome)
